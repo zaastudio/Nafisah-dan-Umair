@@ -61,3 +61,7 @@
 .page--wishes.is-active{transition:opacity .8s ease!important}
 @keyframes masuk{from{opacity:0}}
 .lapis.gerbang,.lapis.atas,.lapis.bawah{animation:masuk 1s ease backwards}
+
+/* jarak tombol dari bingkai bawah */
+.page--invite .invite__content{padding-bottom:58px!important}
+.page--invite .invite__content::before{margin-top:-10px}
