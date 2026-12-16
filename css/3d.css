@@ -33,3 +33,15 @@
 .lapis.gerbang,.lapis.atas,.lapis.bawah{animation:masuk 1.8s ease-out backwards}
 @media(prefers-reduced-motion:reduce){.lapis{animation:none;transition:none}}
 .page--wishes.is-active{transition:opacity .8s ease .7s,visibility 0s linear .7s!important}
+
+/* halaman ucapan mewah */
+.page--wishes{background:linear-gradient(rgba(255,252,246,.25),rgba(255,252,246,.25)),url(../assets/images/latar.jpg) center/cover!important}
+.wishes__top{display:none}
+.wishes__head,.wish-form,.wish-list-wrap,.wishes__foot{background:rgba(255,253,248,.9);border:1px solid #b8964f!important;outline:1px solid #b8964f;outline-offset:-6px;border-radius:18px;box-shadow:0 14px 34px rgba(35,63,101,.2);padding:28px 20px!important;margin-bottom:22px}
+.wishes__head{border-radius:180px 180px 18px 18px;padding-top:64px!important}
+.wishes__title{letter-spacing:.06em!important}
+
+/* bingkai emas di cover */
+.page--invite .invite__content{border:2px solid #b8964f;outline:1px solid #b8964f;outline-offset:-9px;box-shadow:0 0 0 5px rgba(255,253,248,.85),0 0 0 6px #b8964f,0 18px 40px rgba(35,63,101,.3);background:linear-gradient(rgba(255,253,248,.93),rgba(248,240,224,.86))}
+.page--invite .invite__content::before{content:"❖";display:block;color:#b8964f;font-size:1.3rem;margin-bottom:8px}
+#open-invitation{border:1px solid #b8964f!important;box-shadow:0 5px 0 #8c6d31,0 12px 20px rgba(140,109,49,.3)!important}
