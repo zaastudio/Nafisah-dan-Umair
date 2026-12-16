@@ -9,7 +9,7 @@
   var mq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
   function reduced() { return !!mq.matches; }
 
-  var PAGE_MS = 1000;
+  var PAGE_MS = 1400;
   var observer = null;
 
   /** Cross-fade from one page to another. Resolves when finished. */
