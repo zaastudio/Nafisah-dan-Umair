@@ -45,3 +45,11 @@
 .page--invite .invite__content{border:2px solid #b8964f;outline:1px solid #b8964f;outline-offset:-9px;box-shadow:0 0 0 5px rgba(255,253,248,.85),0 0 0 6px #b8964f,0 18px 40px rgba(35,63,101,.3);background:linear-gradient(rgba(255,253,248,.93),rgba(248,240,224,.86))}
 .page--invite .invite__content::before{content:"❖";display:block;color:#b8964f;font-size:1.3rem;margin-bottom:8px}
 #open-invitation{border:1px solid #b8964f!important;box-shadow:0 5px 0 #8c6d31,0 12px 20px rgba(140,109,49,.3)!important}
+
+/* versi ringan */
+.page--invite:not(.is-active) .gerbang{scale:1.8}
+.page--invite:not(.is-active) .atas,.page--invite:not(.is-active) .bawah{scale:1.4}
+.page--invite:not(.is-active) .latar{scale:1.15}
+.page--invite .invite__content,.page--invite .invite__content *{text-shadow:none}
+.page--invite .invite__content{transform:none}
+@media(pointer:coarse){.lapis{will-change:scale,opacity}}
