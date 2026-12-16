@@ -53,3 +53,11 @@
 .page--invite .invite__content,.page--invite .invite__content *{text-shadow:none}
 .page--invite .invite__content{transform:none}
 @media(pointer:coarse){.lapis{will-change:scale,opacity}}
+
+/* tanpa zoom: hanya pudar (ringan di HP) */
+.lapis,.page--invite .invite__content{scale:none!important;transition:none!important;will-change:auto!important}
+.page--invite:not(.is-active) .lapis,.page--invite:not(.is-active) .invite__content{opacity:1!important}
+.page--invite:not(.is-active){transition:opacity .8s ease,visibility 0s linear .8s!important}
+.page--wishes.is-active{transition:opacity .8s ease!important}
+@keyframes masuk{from{opacity:0}}
+.lapis.gerbang,.lapis.atas,.lapis.bawah{animation:masuk 1s ease backwards}
